@@ -10,5 +10,17 @@
         "9A:9D:69:CF:FE:94:07:AD:04:11:DA:DB:E7:58:0C:BE:DE:5B:D4:49:1F:0C:9D:90:DF:AE:25:0B:71:B1:A5:88"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sfbstudios.aurafarming.pilot",
+      "sha256_cert_fingerprints": [
+        "A7:8A:D7:CF:CA:FC:F6:F2:75:D8:FC:77:F3:51:83:8C:66:5F:6B:2E:DE:D4:12:21:70:EC:2E:C7:EB:FF:C1:65"
+      ]
+    }
   }
 ]
